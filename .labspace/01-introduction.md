@@ -1,21 +1,24 @@
 # Introduction
 
-👋 Welcome to the **Labspace starter** lab! During this lab, you will learn to do the following:
+## Run your first container
 
-- Learning Objective 1
-- Learning Objective 2
-- Learning Objective 3
-- Learning Objective 4
+Welcome! 🐳
 
+1. Run a container using the `docker run` command:
 
-## 🙋 What is a Labspace again?
+    ```bash
+    docker run -d nginx
+    ```
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis lacinia nisi sit amet auctor accumsan. Maecenas suscipit, libero quis ullamcorper pulvinar, dolor nisl vehicula orci, vel egestas arcu nibh eget enim. 
+2. See the container running using the `docker ps` command:
 
-Suspendisse potenti. Pellentesque eleifend eget ante eu egestas. 
+    ```bash
+    docker ps
+    ```
 
-Nunc sit amet dapibus erat. Aliquam diam arcu, fringilla hendrerit metus sed, pellentesque fringilla lacus. 
+    You should see output similar to the following:
 
-Nulla ornare nulla risus. Curabitur ut ipsum euismod, accumsan lorem eu, pretium lorem. Fusce imperdiet fermentum hendrerit.
-
-
+    ```console no-run-button no-copy-button
+    CONTAINER ID   IMAGE     COMMAND                  CREATED          STATUS          PORTS     NAMES
+    10165bd18b83   nginx     "/docker-entrypoint.…"   16 seconds ago   Up 16 seconds   80/tcp    upbeat_germain
+    ```
